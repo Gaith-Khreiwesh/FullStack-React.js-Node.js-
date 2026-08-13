@@ -1,0 +1,24 @@
+
+> carpet-laundry-backend@1.0.0 start:prod
+> node dist/main
+
+(node:112514) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+[32m[Nest] 112514  - [39m08/13/2026, 3:45:18 PM [32m    LOG[39m [38;5;3m[NestFactory] [39m[32mStarting Nest application...[39m
+[32m[Nest] 112514  - [39m08/13/2026, 3:45:18 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAppModule dependencies initialized[39m[38;5;3m +19ms[39m
+[32m[Nest] 112514  - [39m08/13/2026, 3:45:18 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 112514  - [39m08/13/2026, 3:45:18 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigHostModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 112514  - [39m08/13/2026, 3:45:18 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 112514  - [39m08/13/2026, 3:45:18 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigModule dependencies initialized[39m[38;5;3m +0ms[39m
+[31m[Nest] 112514  - [39m08/13/2026, 3:45:23 PM [31m  ERROR[39m [38;5;3m[MongooseModule] [39m[31mUnable to connect to the database. Retrying (1)...[39m
+MongooseServerSelectionError: Could not connect to any servers in your MongoDB Atlas cluster. One common reason is that you're trying to access the database from an IP that isn't whitelisted. Make sure your current IP address is on your Atlas cluster's IP whitelist: https://www.mongodb.com/docs/atlas/security-whitelist/
+    at _handleConnectionErrors (/app/backend/node_modules/mongoose/lib/connection.js:816:11)
+    at NativeConnection.asPromise (/app/backend/node_modules/mongoose/lib/connection.js:1278:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async /app/backend/node_modules/@nestjs/mongoose/dist/mongoose-core.module.js:65:112
+[31m[Nest] 112514  - [39m08/13/2026, 3:45:32 PM [31m  ERROR[39m [38;5;3m[MongooseModule] [39m[31mUnable to connect to the database. Retrying (2)...[39m
+MongooseServerSelectionError: Could not connect to any servers in your MongoDB Atlas cluster. One common reason is that you're trying to access the database from an IP that isn't whitelisted. Make sure your current IP address is on your Atlas cluster's IP whitelist: https://www.mongodb.com/docs/atlas/security-whitelist/
+    at _handleConnectionErrors (/app/backend/node_modules/mongoose/lib/connection.js:816:11)
+    at NativeConnection.asPromise (/app/backend/node_modules/mongoose/lib/connection.js:1278:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async /app/backend/node_modules/@nestjs/mongoose/dist/mongoose-core.module.js:65:112
